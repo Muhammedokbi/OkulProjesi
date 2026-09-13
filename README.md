@@ -55,7 +55,7 @@ Anakartın arka yüzünde durum takibi ve kullanıcı arayüzü için **OLED Ekr
 ### 📐 Şematik ve Çizim
 Devre şeması ve çizim detayları vektörel formatta projeye eklenmiştir:
 * 🔗 [Çizim Şeması (SVG)](Fotolar/ÇizimŞeması.svg)
-
+* 🔗 [Önemli (SVG)](Fotolar/PİN-Boyut.svg)
 ---
 
 ## 📁 Dosya Yapısı
