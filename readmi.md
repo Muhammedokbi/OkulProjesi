@@ -4,6 +4,30 @@ Bu proje, **Teensy 4.1** mikrodenetleyici tabanlı, üzerinde **MPU-6050** ivme/
 
 ---
 
+## 📌 Motor ve Sürücü Düzeni
+
+- **Motor Düzeni:** Önde 2 adet güçlü motor, arkada motor yok (serbest tekerlek) Ama Yedek Koydum.
+- **Motor Özellikleri:** 12V, 120 RPM, 14 kg·cm redüktörlü DC motor.
+- **Motor Sürücü:** 2 motoru bağımsız kontrol edebilen güçlü H-köprü sürücü kullanılacak.
+
+---
+
+## 🛒 Kullanılan Malzeme Listesi
+
+* [L298 Çift Motor Sürücü Kartı (Yeşil PCB)](https://www.robotistan.com/l298-cift-motor-surucu-karti-dual-motor-driver-yesil-pcb)
+* [JST-XH 2.54mm Düz 4-Pin Konnektör](https://www.robotistan.com/jstxh-254mm-duz-4pin-konnektor)
+* [Metal DC Geared Motor 12V 100RPM 42kgcm - DFRobot](https://www.direnc.net/metal-dc-geared-motor-12v-100rpm-42kgcm-dfrobot-en)
+* [8-Pin Dişi Header](https://www.robotistan.com/8-pin-disi-header)
+* [Emax ES3005DE Su Geçirmez Servo](https://www.robotistan.com/emax-es3005de-su-gecirmez-servo)
+* [LM2596-ADJ 3A Voltaj Regülatör Kartı (7-Segmentli)](https://www.robotistan.com/7-segmentli-ayarlanabilir-3a-voltaj-regulator-karti-lm2596-adj)
+* [2-Pin 3.5 mm Yeşil Klemens](https://www.robotistan.com/2-pin-3-5-mm-yesil-klemens)
+* [WS2812 8'li Şerit LED](https://www.robotistan.com/ws2812-8li-serit-led)
+* [25V 100uF Kondansatör](https://www.robotistan.com/25v-100uf-kondansator)
+* [16V 1000uF Kondansatör Paketi (5 Adet)](https://www.robotistan.com/16v-1000uf-kondansator-paketi-5-adet)
+* [SMD 1206 470R (25 Adet)](https://www.robotistan.com/smd-1206-470r-25-adet)
+
+---
+
 ## 📸 Proje Görselleri
 
 ### Ön Yüz (Top Layer)
@@ -31,18 +55,6 @@ Anakartın arka yüzünde durum takibi ve kullanıcı arayüzü için **OLED Ekr
 ### 📐 Şematik ve Çizim
 Devre şeması ve çizim detayları vektörel formatta projeye eklenmiştir:
 * 🔗 [Çizim Şeması (SVG)](Fotolar/ÇizimŞeması.svg)
-
----
-
-## 🛠️ Donanım Özellikleri
-
-- **Ana İşlemci:** Teensy 4.1 Dev Board Soketi
-- **IMU Sensörü:** MPU-6050 (I2C haberleşmeli 6 eksen ivme ve jiroskop)
-- **Ekran Desteği:** SH1106 / SSD1306 OLED Ekran Desteği (Arka Yüzde)
-- **Güç Girişi:** 2-Pin klemens ve filtreleme kondansatörleri
-- **Giriş/Çıkış Portları:** 
-  - Çok sayıda JST-XH (2.54mm) konnektör yuvası (Sensörler, encoder'lar ve motor sürücüler için)
-  - Direnç korumalı sinyal hatları
 
 ---
 
